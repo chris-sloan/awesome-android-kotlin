@@ -50,7 +50,7 @@ The first time the app is opened, it downloads the whole current catalogue. The 
 
 ### SYN-006: Each pull matches the catalogue
 
-Each pull makes the device's copy match the backend's catalogue. New entries are added, changed entries are updated, and entries removed from the catalogue are removed from the device unless the user has kept them ([RET-001](retention.md#ret-001-starred-and-listed-entries-are-kept)).
+Each pull makes the device's copy match the backend's catalogue. New entries are added, changed entries are updated, and entries removed from the catalogue are erased from the device unless the user has kept them ([RET-001](retention.md#ret-001-starred-and-listed-entries-are-kept)).
 
 **Acceptance criteria**
 

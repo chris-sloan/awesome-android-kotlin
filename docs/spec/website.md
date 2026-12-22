@@ -51,13 +51,13 @@ Every combination of search term, filters, match all or match any choice, and so
 - Opening the address of a search applies the same search term, filters, match all or match any choice, and sort order to the catalogue.
 - The address never includes Starred, Available offline or user-created lists.
 
-### WEB-007: Addresses of deleted entries
+### WEB-007: Addresses of removed entries
 
-Opening the web address of an entry that is no longer in the catalogue says so, and links to the original resource ([RET-004](retention.md#ret-004-records-of-deleted-entries)).
+Opening the web address of an entry that is no longer in the catalogue says so, and links to the original resource ([RET-004](retention.md#ret-004-records-of-removed-entries)).
 
 **Acceptance criteria**
 
-- Opening the address of a deleted entry shows its title, a message that it is no longer in the catalogue, and its original link.
+- Opening the address of a removed entry shows its title, a message that it is no longer in the catalogue, and its original link.
 
 ### WEB-008: Tag outgoing links
 

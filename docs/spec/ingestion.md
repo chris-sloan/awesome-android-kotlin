@@ -17,7 +17,7 @@ The backend checks the feeds every Monday.
 **Acceptance criteria**
 
 - The feeds are checked once every Monday.
-- An issue published on the Sunday before is in the catalogue after Monday’s check.
+- An issue published on the Sunday before is in the catalogue once Monday’s check, or one of its retries ([ING-008](#ing-008-retries-and-alerts)), succeeds.
 
 ### ING-003: Only items under 6 months old
 

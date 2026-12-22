@@ -148,7 +148,7 @@ There is no limit on the number of starred entries, lists, or entries in a list.
 
 ### APP-015: Running out of storage
 
-When the device runs out of storage, the app shows a useful error message.
+When the device runs out of storage, the app shows an error message that says which action failed and that storage is the cause.
 
 **Acceptance criteria**
 
@@ -261,7 +261,7 @@ Opening an entry’s web address on a device with the app installed opens that e
 
 ### APP-027: Deep links to entries no longer in the catalogue
 
-If a deep link points to an entry that is no longer in the catalogue, the app opens it when the user has kept it on the device. Otherwise the app shows that the entry is no longer in the catalogue, with its original link ([RET-004](retention.md#ret-004-records-of-deleted-entries)).
+If a deep link points to an entry that is no longer in the catalogue, the app opens it when the user has kept it on the device. Otherwise the app shows that the entry is no longer in the catalogue, with its original link ([RET-004](retention.md#ret-004-records-of-removed-entries)).
 
 **Acceptance criteria**
 
