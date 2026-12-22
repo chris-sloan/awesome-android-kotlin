@@ -19,14 +19,15 @@ The backend checks the feeds every Monday.
 - The feeds are checked once every Monday.
 - An issue published on the Sunday before is in the catalogue after Monday’s check.
 
-### ING-003: No issue is skipped
+### ING-003: Only items under 6 months old
 
-Each check takes in every issue in the feed that has not been taken in before.
+Each check looks at every item in the feed that is under 6 months old. An item whose link is not in the catalogue is added. An item whose link is already in the catalogue is not added again; its entry's sources and last featured date are updated instead ([ING-006](#ing-006-every-item-becomes-an-entry)).
 
 **Acceptance criteria**
 
-- An issue missing from the feed on one Monday is taken in on the first Monday it appears.
-- An issue already taken in is not taken in again.
+- No item more than 6 months old is taken in.
+- An item under 6 months old that is missing from the catalogue is added, even if it was missing from the feed at an earlier check.
+- An item already in the catalogue does not create a second entry.
 
 ### ING-004: First run
 
