@@ -38,3 +38,12 @@ On Android and iOS, if the user tries to add an entry to Available offline with 
 - Trying to add an entry to Available offline with no connection does not add it, and tells the user it cannot be saved yet.
 - When a connection returns, the user receives a local notification reminding them of the entry they tried to save.
 - The entry is added to Available offline, and its page saved, only after the user confirms.
+
+### SYN-005: First open
+
+The first time the app is opened, it downloads the whole current catalogue. The app ships with no catalogue data. If there is no network connection on first open, the app tells the user it needs one to get started.
+
+**Acceptance criteria**
+
+- On first open with a connection, the app downloads the whole catalogue before showing it.
+- On first open with no connection, the app shows that a connection is needed to get started.
