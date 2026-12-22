@@ -56,3 +56,11 @@ Each pull makes the device's copy match the backend's catalogue. New entries are
 
 - After a pull, every entry in the backend's catalogue is on the device, with the same fields.
 - After a pull, an entry removed from the catalogue is gone from the device unless it is starred or in a list.
+
+### SYN-007: Pulling by hand
+
+As well as pulling when the app is opened ([APP-023](apps.md#app-023-new-data-available)), users can start a pull at any time.
+
+**Acceptance criteria**
+
+- With a connection, the user can start a pull while the app is open, and it behaves as in SYN-006.
