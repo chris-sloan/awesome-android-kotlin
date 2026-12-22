@@ -21,16 +21,17 @@ The Android and iOS apps have a built-in list, Available offline. When an entry 
 
 ### SYN-003: Opening a link offline
 
-If the user opens the link of an entry that is not in Available offline while there is no network connection, the app tells them the page needs a connection and offers to add the entry to Available offline.
+If the user opens the link of an entry that is not in Available offline while there is no network connection, the app tells them the page needs a connection. On Android and iOS it also offers to add the entry to Available offline.
 
 **Acceptance criteria**
 
 - With no network connection, opening the link of an entry not in Available offline shows that the page needs a connection.
-- The user is offered the option to add the entry to Available offline.
+- On Android and iOS, the user is offered the option to add the entry to Available offline.
+- On desktop, no such option is offered.
 
 ### SYN-004: Saving for offline while offline
 
-If the user tries to add an entry to Available offline with no network connection, the app tells them it cannot be saved yet and that they will be reminded. When a connection returns, the app reminds them with a local notification, and the entry is added only if they confirm.
+On Android and iOS, if the user tries to add an entry to Available offline with no network connection, the app tells them it cannot be saved yet and that they will be reminded. When a connection returns, the app reminds them with a local notification, and the entry is added only if they confirm.
 
 **Acceptance criteria**
 
