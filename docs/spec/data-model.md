@@ -62,7 +62,7 @@ Every entry gets every tag that applies, with no limit on how many. An entry get
 **Acceptance criteria**
 
 - Each entry carries every type, topic and platform tag that applies to it.
-- Given the same entry, tagging produces the same tags each time.
+- Each entry is tagged once, when it is first taken in, and keeps those tags.
 
 ### DAT-007: Type tags
 
