@@ -77,12 +77,14 @@ The website has a privacy policy.
 
 ### WEB-010: Consent before collecting usage data
 
-The website asks for the user’s consent before it collects usage data.
+The website asks for the user’s consent before it collects usage data. The user can change their consent at any time.
 
 **Acceptance criteria**
 
 - No usage data is collected before the user consents.
 - If the user declines, no usage data is collected.
+- The user can give or withdraw consent at any time.
+- After the user withdraws consent, no further usage data is collected.
 
 ### WEB-011: Usage data collected
 
