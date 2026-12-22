@@ -47,3 +47,12 @@ The first time the app is opened, it downloads the whole current catalogue. The 
 
 - On first open with a connection, the app downloads the whole catalogue before showing it.
 - On first open with no connection, the app shows that a connection is needed to get started.
+
+### SYN-006: Each pull matches the catalogue
+
+Each pull makes the device's copy match the backend's catalogue. New entries are added, changed entries are updated, and entries removed from the catalogue are removed from the device unless the user has kept them ([RET-001](retention.md#ret-001-starred-and-listed-entries-are-kept)).
+
+**Acceptance criteria**
+
+- After a pull, every entry in the backend's catalogue is on the device, with the same fields.
+- After a pull, an entry removed from the catalogue is gone from the device unless it is starred or in a list.
