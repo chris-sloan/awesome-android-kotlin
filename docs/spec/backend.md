@@ -4,12 +4,12 @@
 
 ### BE-001: Notify only when there is new data
 
-The backend sends the new-data notification ([APP-023](apps.md#app-023-new-data-available)) only after a run that added new entries.
+The new-data notification ([APP-023](apps.md#app-023-new-data-available)) is sent at a set notification time, not when entries arrive. At that time, the backend sends one notification if any new entries were added to the catalogue since the last notification, from any source.
 
 **Acceptance criteria**
 
-- A run that adds new entries leads to a notification.
-- A run that adds no new entries sends no notification.
+- If new entries were added since the last notification, one notification is sent at the next notification time, however many sources or retries added them.
+- If no new entries were added since the last notification, no notification is sent.
 
 ## Corrections
 
