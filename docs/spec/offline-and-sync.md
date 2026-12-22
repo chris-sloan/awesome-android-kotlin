@@ -63,4 +63,4 @@ As well as pulling when the app is opened ([APP-023](apps.md#app-023-new-data-av
 
 **Acceptance criteria**
 
-- With a connection, the user can start a pull while the app is open, and it behaves as in SYN-006.
+- With a connection, the user can start a pull while the app is open, and it behaves as in [SYN-006](#syn-006-each-pull-matches-the-catalogue).
