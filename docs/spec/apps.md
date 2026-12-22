@@ -296,21 +296,23 @@ The app has a privacy policy.
 
 - The app links to its privacy policy.
 
-### APP-031: Consent before collecting usage data
+### APP-031: Fault data
 
-The app asks for the user’s consent before it collects usage data. The user can change their consent at any time.
-
-**Acceptance criteria**
-
-- No usage data is collected before the user consents.
-- If the user declines, no usage data is collected.
-- The user can give or withdraw consent at any time.
-- After the user withdraws consent, no further usage data is collected.
-
-### APP-032: Usage data collected
-
-With the user’s consent ([APP-031](#app-031-consent-before-collecting-usage-data)), the app records which entries are opened, which searches and filters are used, when entries and searches are shared, and when shared addresses are opened in the app.
+The app collects data about crashes, errors and failed pulls, so that problems with the product can be found and fixed. The privacy policy explains this.
 
 **Acceptance criteria**
 
-- With consent given, opening an entry, running a search, applying a filter, sharing, and opening a shared address in the app are each recorded.
+- Crashes, errors and failed pulls in the app are recorded.
+- The privacy policy ([APP-030](#app-030-privacy-policy)) describes the fault data collected.
+
+### APP-032: Usage statistics
+
+The app records which entries are opened, which searches and filters are used, when entries and searches are shared, and when shared addresses are opened in the app. This is on by default, cannot identify individual users, and the user can turn it off or back on at any time.
+
+**Acceptance criteria**
+
+- With usage statistics on, opening an entry, running a search, applying a filter, sharing, and opening a shared address in the app are each recorded.
+- Usage statistics are on when the app is first installed.
+- No usage statistic identifies an individual user.
+- The user can turn usage statistics off or back on at any time.
+- With usage statistics off, none are recorded.

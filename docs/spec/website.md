@@ -75,21 +75,23 @@ The website has a privacy policy.
 
 - The website links to its privacy policy.
 
-### WEB-010: Consent before collecting usage data
+### WEB-010: Fault data
 
-The website asks for the user’s consent before it collects usage data. The user can change their consent at any time.
-
-**Acceptance criteria**
-
-- No usage data is collected before the user consents.
-- If the user declines, no usage data is collected.
-- The user can give or withdraw consent at any time.
-- After the user withdraws consent, no further usage data is collected.
-
-### WEB-011: Usage data collected
-
-With the user’s consent ([WEB-010](#web-010-consent-before-collecting-usage-data)), the website records which entries are opened, which searches and filters are used, when entries and searches are shared, and when shared addresses are opened.
+The website collects data about errors, so that problems with the product can be found and fixed. The privacy policy explains this.
 
 **Acceptance criteria**
 
-- With consent given, opening an entry, running a search, applying a filter, sharing, and opening a shared address on the website are each recorded.
+- Errors on the website are recorded.
+- The privacy policy ([WEB-009](#web-009-privacy-policy)) describes the fault data collected.
+
+### WEB-011: Usage statistics
+
+The website records which entries are opened, which searches and filters are used, when entries and searches are shared, and when shared addresses are opened. This is on by default, cannot identify individual visitors, and the user can turn it off or back on at any time.
+
+**Acceptance criteria**
+
+- With usage statistics on, opening an entry, running a search, applying a filter, sharing, and opening a shared address on the website are each recorded.
+- Usage statistics are on for a first-time visitor.
+- No usage statistic identifies an individual visitor.
+- The user can turn usage statistics off or back on at any time.
+- With usage statistics off, none are recorded.
