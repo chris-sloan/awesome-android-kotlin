@@ -64,3 +64,12 @@ As well as pulling when the app is opened ([APP-023](apps.md#app-023-new-data-av
 **Acceptance criteria**
 
 - With a connection, the user can start a pull while the app is open, and it behaves as in [SYN-006](#syn-006-each-pull-matches-the-catalogue).
+
+### SYN-008: Complete downloads only
+
+The device's copy of the catalogue is only updated once a download has completed. A download that fails or is interrupted leaves the device's copy unchanged.
+
+**Acceptance criteria**
+
+- A pull that is interrupted part way leaves the device's catalogue exactly as it was before the pull.
+- The device's catalogue changes only after the whole download has arrived.
