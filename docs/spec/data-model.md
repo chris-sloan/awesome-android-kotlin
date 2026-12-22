@@ -57,7 +57,7 @@ Two links count as the same once any redirects have been followed to the final p
 
 ### DAT-006: Tagging rules
 
-Every entry gets every tag that applies, with no limit on how many. An entry gets a topic tag when it substantially covers that tag’s definition. Type tags don’t exclude each other: a video that teaches gets both `#video` and `#tutorial`. The tag list grows when new content needs a tag that doesn’t exist yet.
+Every entry gets every tag that applies, with no limit on how many. An entry gets a topic tag when it substantially covers that tag’s definition. Type tags don’t exclude each other: a video that teaches gets both `#video` and `#tutorial`. Entries are only given tags listed in [DAT-007](#dat-007-type-tags), [DAT-008](#dat-008-topic-tags) and [DAT-009](#dat-009-platform-tags). New tags are added by updating those tables.
 
 **Acceptance criteria**
 
@@ -112,7 +112,7 @@ Every entry gets every tag that applies, with no limit on how many. An entry get
 
 ### DAT-009: Platform tags
 
-A platform tag names a platform the resource is written about. Like the other tags, the list grows when a resource covers a platform not yet listed ([DAT-006](#dat-006-tagging-rules)). The platform tags are `#android`, `#ios`, `#desktop`, `#jvm` and `#web`.
+A platform tag names a platform the resource is written about. The platform tags are `#android`, `#ios`, `#desktop`, `#jvm` and `#web`.
 
 **Acceptance criteria**
 
