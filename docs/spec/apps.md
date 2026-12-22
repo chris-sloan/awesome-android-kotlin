@@ -179,6 +179,7 @@ Users can view entries they deleted in the last 30 days and restore any of them.
 
 - An entry deleted under [APP-017](#app-017-removing-the-last-star-or-list-from-an-old-entry), [APP-019](#app-019-delete-a-kept-entry) or [APP-021](#app-021-delete-a-list) appears in the deleted list for 30 days.
 - The user can restore an entry from the deleted list.
+- Entries in the deleted list do not appear when browsing, searching or filtering.
 
 ### APP-019: Delete a kept entry
 
