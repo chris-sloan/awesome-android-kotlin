@@ -24,11 +24,11 @@ An entry the user deletes under [APP-017](apps.md#app-017-removing-the-last-star
 
 ### RET-003: The 6-month window
 
-Every Monday, before that week’s new issues are taken in ([ING-002](ingestion.md#ing-002-weekly-check)), entries whose issue date is more than 6 months old are removed from the catalogue.
+Every Monday, before that week’s new issues are taken in ([ING-002](ingestion.md#ing-002-weekly-check)), entries whose last featured date is more than 6 months old are removed from the catalogue.
 
 **Acceptance criteria**
 
-- After Monday’s run, no entry in the catalogue has an issue date more than 6 months old.
+- After Monday’s run, no entry in the catalogue has a last featured date more than 6 months old.
 - Old entries are removed before that Monday’s new issues are taken in.
 
 ### RET-004: Records of deleted entries

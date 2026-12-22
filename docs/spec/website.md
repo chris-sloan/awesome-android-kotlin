@@ -22,7 +22,7 @@ Users can view every field of an entry.
 
 **Acceptance criteria**
 
-- The user can see the title, description, tags, every source and issue it appeared in, issue date and date added of any entry.
+- The user can see the title, description, tags, every source and issue it appeared in, first and last featured dates, and date added of any entry.
 - The user can see when an entry appeared in more than one source.
 
 ### WEB-004: No stars or lists

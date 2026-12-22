@@ -6,11 +6,11 @@ These requirements apply to the Android, iOS and desktop apps.
 
 ### APP-001: Latest entries first
 
-By default, entries are listed by issue date, newest first.
+By default, entries are listed by last featured date, newest first.
 
 **Acceptance criteria**
 
-- On opening the app, entries are listed by issue date, newest first.
+- On opening the app, entries are listed by last featured date, newest first.
 
 ## Search
 
@@ -26,7 +26,7 @@ Free-text search matches the title, description, tags and source name.
 
 ### APP-003: Filter fields
 
-Users can filter by tags, source, source issue number, issue date and date added.
+Users can filter by tags, source, source issue number, first featured date, last featured date and date added.
 
 **Acceptance criteria**
 
@@ -65,8 +65,10 @@ When the user searches and has filters applied, the search narrows both the matc
 
 Users can sort by:
 
-- Issue date, newest first (default)
-- Issue date, oldest first
+- Last featured, newest first (default)
+- Last featured, oldest first
+- First featured, newest first
+- First featured, oldest first
 - Date added, newest first
 - Date added, oldest first
 - Title, A–Z
@@ -74,7 +76,7 @@ Users can sort by:
 **Acceptance criteria**
 
 - Each sort option orders results as named.
-- With no sort chosen, results are sorted by issue date, newest first.
+- With no sort chosen, results are sorted by last featured date, newest first.
 
 ## Entries
 
@@ -93,7 +95,7 @@ Users can view every field of an entry, including whether it is starred and whic
 
 **Acceptance criteria**
 
-- The user can see the title, description, tags, every source and issue it appeared in, issue date and date added of any entry.
+- The user can see the title, description, tags, every source and issue it appeared in, first and last featured dates, and date added of any entry.
 - The user can star or unstar the entry and add it to or remove it from lists.
 - The user can see whether the entry is starred and which lists it is in.
 - The user can see when an entry appeared in more than one source.

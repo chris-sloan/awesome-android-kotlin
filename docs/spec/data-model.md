@@ -11,7 +11,8 @@ Each entry has:
 - **Description:** the newsletter’s text describing the resource
 - **Tags:** type, topic and platform
 - **Sources:** each source and issue the entry appeared in, with that issue’s date
-- **Issue date:** see [DAT-004](#dat-004-issue-date)
+- **First featured:** see [DAT-004](#dat-004-first-and-last-featured)
+- **Last featured:** see [DAT-004](#dat-004-first-and-last-featured)
 - **Date added:** when the entry entered the catalogue
 
 **Acceptance criteria**
@@ -34,13 +35,14 @@ Each entry records every source and issue it appeared in.
 
 - An entry that appeared in more than one issue lists each source and issue number.
 
-### DAT-004: Issue date
+### DAT-004: First and last featured
 
-An entry’s issue date is the date of the earliest issue it appeared in.
+An entry’s first featured date is the date of the earliest issue it appeared in. Its last featured date is the date of the latest.
 
 **Acceptance criteria**
 
-- For an entry that appeared in several issues, sorting and filtering by issue date use the earliest issue’s date.
+- For an entry that appeared in several issues, first featured is the earliest issue’s date and last featured is the latest issue’s date.
+- When an entry appears in a new issue, its last featured date changes to that issue’s date.
 
 ### DAT-005: When two links are the same
 
