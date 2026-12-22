@@ -131,11 +131,11 @@ Users can create lists, give each a name, add any entry to them, and remove it a
 
 ### APP-013: Stars and lists as filters
 
-Starred, and each list the user creates, is a filter option that combines with other filters as in [APP-004](#app-004-match-all-and-match-any).
+Starred, Available offline on Android and iOS ([SYN-002](offline-and-sync.md#syn-002-available-offline)), and each list the user creates, is a filter option that combines with other filters as in [APP-004](#app-004-match-all-and-match-any).
 
 **Acceptance criteria**
 
-- Starred and every user-created list appear as filter options.
+- Starred, Available offline and every user-created list appear as filter options.
 - They appear in the match all and match any results like any other filter.
 
 ### APP-014: No limits
@@ -206,19 +206,19 @@ Users can delete a list they created. Before deleting, the app warns how many en
 
 **Acceptance criteria**
 
-- Entries to be deleted are those older than 6 months that are in this list only and not starred.
+- Entries to be deleted are those older than 6 months that are not starred and are in no other list, including Available offline.
 - The warning shows that number, and the number of other entries that will only lose this list.
 - Confirming deletes the list and moves the entries to be deleted to the deleted list; cancelling changes nothing.
 
 ### APP-022: How lists look
 
-Each list the user creates has a name, a colour, and either an emoji or an icon from a built-in set. The user can rename a list, change its colour, emoji or icon, and reorder lists at any time. Starred is fixed: it cannot be renamed, changed or deleted.
+Each list the user creates has a name, a colour, and either an emoji or an icon from a built-in set. The user can rename a list, change its colour, emoji or icon, and reorder lists at any time. Starred and Available offline are fixed: they cannot be renamed, changed or deleted.
 
 **Acceptance criteria**
 
 - Creating a list asks for a name, a colour, and an emoji or an icon.
 - The user can change any of these on a list they created, and reorder their lists.
-- Starred offers no rename, edit or delete action.
+- Starred and Available offline offer no rename, edit or delete action.
 
 ## Notifications
 

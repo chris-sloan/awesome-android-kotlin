@@ -11,7 +11,7 @@ Each app keeps a full copy of the catalogue on the device. Browsing, search, fil
 
 ### SYN-002: Available offline
 
-The Android and iOS apps have a built-in list, Available offline. When an entry is added to it, the app saves a copy of the entry’s page on the device. Opening that entry’s link with no network connection shows the saved copy.
+The Android and iOS apps have a built-in list, Available offline. When an entry is added to it, the app saves a copy of the entry’s page on the device. Opening that entry’s link with no network connection shows the saved copy. Available offline is a list like Starred: it keeps entries ([RET-001](retention.md#ret-001-starred-and-listed-entries-are-kept)), is a filter ([APP-013](apps.md#app-013-stars-and-lists-as-filters)), and cannot be renamed or deleted ([APP-022](apps.md#app-022-how-lists-look)).
 
 **Acceptance criteria**
 
