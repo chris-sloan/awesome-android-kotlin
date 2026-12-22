@@ -243,11 +243,12 @@ Users can share any entry as its web address ([WEB-005](website.md#web-005-a-web
 
 ### APP-025: Share a search
 
-Users can share a search, with its filters and sort order, as its web address ([WEB-006](website.md#web-006-a-web-address-for-every-search)).
+Users can share a search, with its filters, match all or match any choice, and sort order, as its web address ([WEB-006](website.md#web-006-a-web-address-for-every-search)).
 
 **Acceptance criteria**
 
-- The user can share the current search term, filters and sort order, and what is shared is the search’s web address.
+- The user can share the current search term, filters, match all or match any choice, and sort order, and what is shared is the search’s web address.
+- Starred, Available offline and the user’s own lists are left out of what is shared.
 
 ### APP-026: Deep links to entries
 
@@ -273,7 +274,7 @@ Opening a search’s web address on a device with the app installed opens that s
 
 **Acceptance criteria**
 
-- With the app installed, opening a search’s web address shows the same search term, filters, sort order and results in the app.
+- With the app installed, opening a search’s web address applies the same search term, filters, match all or match any choice, and sort order in the app.
 - Without the app installed, the address opens the search on the website.
 
 ## Usage data

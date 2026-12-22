@@ -44,11 +44,12 @@ Every entry has its own web address that loads that entry.
 
 ### WEB-006: A web address for every search
 
-Every combination of search term, filters and sort order has its own web address that loads those results.
+Every combination of search term, filters, match all or match any choice, and sort order has its own web address. Starred, Available offline and user-created lists are never part of the address, because they exist only on one device.
 
 **Acceptance criteria**
 
-- Opening the address of a search shows the same search term, filters, sort order and results.
+- Opening the address of a search applies the same search term, filters, match all or match any choice, and sort order to the catalogue.
+- The address never includes Starred, Available offline or user-created lists.
 
 ### WEB-007: Addresses of deleted entries
 
