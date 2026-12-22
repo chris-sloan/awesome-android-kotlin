@@ -73,3 +73,12 @@ The device's copy of the catalogue is only updated once a download has completed
 
 - A pull that is interrupted part way leaves the device's catalogue exactly as it was before the pull.
 - The device's catalogue changes only after the whole download has arrived.
+
+### SYN-009: Failed pulls
+
+When a pull fails, the app tells the user, whether the pull started when the app opened or the user started it.
+
+**Acceptance criteria**
+
+- A failed pull started by the user shows that the pull failed.
+- A failed pull started when the app opened shows that the pull failed.
