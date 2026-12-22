@@ -1,0 +1,40 @@
+# Retention
+
+## User-led retention
+
+### RET-001: Starred and listed entries are kept
+
+An entry that is starred, in Available offline, or in any user-created list stays on the device after it falls outside the 6-month window.
+
+**Acceptance criteria**
+
+- An entry older than 6 months that is starred or in a list is still on the device and still visible to the user.
+- An entry older than 6 months with no star and no list is not kept.
+
+### RET-002: Deleted entries are kept for 30 days
+
+An entry the user deletes under [APP-017](apps.md#app-017-removing-the-last-star-or-list-from-an-old-entry), [APP-019](apps.md#app-019-delete-a-kept-entry) or [APP-021](apps.md#app-021-delete-a-list) is marked as deleted, not removed. It is removed from the device 30 days later unless the user restores it.
+
+**Acceptance criteria**
+
+- A deleted entry stays on the device, marked as deleted, for 30 days.
+- After 30 days without being restored, the entry is removed from the device.
+
+## Catalogue retention
+
+### RET-003: The 6-month window
+
+Every Monday, before that week’s new issues are taken in ([ING-002](ingestion.md#ing-002-weekly-check)), entries whose issue date is more than 6 months old are removed from the catalogue.
+
+**Acceptance criteria**
+
+- After Monday’s run, no entry in the catalogue has an issue date more than 6 months old.
+- Old entries are removed before that Monday’s new issues are taken in.
+
+### RET-004: Records of deleted entries
+
+When an entry is deleted from the catalogue, the backend keeps a record of its title and original link for ever.
+
+**Acceptance criteria**
+
+- After an entry leaves the catalogue, its title and original link can still be looked up by its web address, however long ago it left.

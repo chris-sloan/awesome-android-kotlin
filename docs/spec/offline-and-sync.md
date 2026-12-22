@@ -1,0 +1,39 @@
+# Offline and sync
+
+### SYN-001: Offline first
+
+Each app keeps a full copy of the catalogue on the device. Browsing, search, filters, sorting, stars and lists all work without a network connection.
+
+**Acceptance criteria**
+
+- With no network connection, the user can browse, search, filter and sort the catalogue as last pulled.
+- With no network connection, the user can star entries and change lists.
+
+### SYN-002: Available offline
+
+The Android and iOS apps have a built-in list, Available offline. When an entry is added to it, the app saves a copy of the entry’s page on the device. Opening that entry’s link with no network connection shows the saved copy.
+
+**Acceptance criteria**
+
+- Adding an entry to Available offline saves a copy of its page on the device.
+- With no network connection, opening the link of an entry in Available offline shows the saved copy.
+- The desktop app has no Available offline list.
+
+### SYN-003: Opening a link offline
+
+If the user opens the link of an entry that is not in Available offline while there is no network connection, the app tells them the page needs a connection and offers to add the entry to Available offline.
+
+**Acceptance criteria**
+
+- With no network connection, opening the link of an entry not in Available offline shows that the page needs a connection.
+- The user is offered the option to add the entry to Available offline.
+
+### SYN-004: Saving for offline while offline
+
+If the user tries to add an entry to Available offline with no network connection, the app tells them it cannot be saved yet and that they will be reminded. When a connection returns, the app reminds them with a local notification, and the entry is added only if they confirm.
+
+**Acceptance criteria**
+
+- Trying to add an entry to Available offline with no connection does not add it, and tells the user it cannot be saved yet.
+- When a connection returns, the user receives a local notification reminding them of the entry they tried to save.
+- The entry is added to Available offline, and its page saved, only after the user confirms.
