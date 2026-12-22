@@ -38,3 +38,12 @@ When an entry is deleted from the catalogue, the backend keeps a record of its t
 **Acceptance criteria**
 
 - After an entry leaves the catalogue, its title and original link can still be looked up by its web address, however long ago it left.
+
+### RET-005: Returning entries
+
+If a link that was removed from the catalogue is featured again, it returns as the same entry, with the same web address ([RET-004](#ret-004-records-of-deleted-entries)). On a device where the user kept it, it is the same entry as the kept copy.
+
+**Acceptance criteria**
+
+- A returning entry has the same web address it had before it was removed.
+- On a device where the user kept the entry, it appears once, not twice.
